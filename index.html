@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+  <meta charset="UTF-8" />
+  <title>Moja strona</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      text-align: center;
+      padding: 50px;
+      background: #f0f0f0;
+    }
+    h1 {
+      margin-bottom: 30px;
+    }
+    button {
+      margin: 5px;
+      padding: 10px 20px;
+      font-size: 16px;
+      cursor: pointer;
+    }
+  </style>
+</head>
+<body>
+  <h1>Moja strona</h1>
+
+  <button onclick="alert('Kliknąłeś guzik 1!')">Przycisk 1</button>
+  <button onclick="changeColor()">Zmień kolor tła</button>
+  <button onclick="showDate()">Pokaż datę</button>
+  <button onclick="toggleText()">Pokaż/Ukryj tekst</button>
+
+  <p id="text" style="display:none; margin-top: 20px;">To jest ukryty tekst.</p>
+
+  <script>
+    function changeColor() {
+      document.body.style.backgroundColor =
+        document.body.style.backgroundColor === "lightblue" ? "#f0f0f0" : "lightblue";
+    } 
+
+    function showDate() {
+      alert("Aktualna data i czas: " + new Date().toLocaleString());
+    }
+
+    function toggleText() {
+      const p = document.getElementById("text");
+      p.style.display = p.style.display === "none" ? "block" : "none";
+    }
+  </script>
+</body>
+</html>
